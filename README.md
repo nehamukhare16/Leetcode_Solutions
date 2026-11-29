@@ -319,6 +319,7 @@
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Sliding Window
 |  |
 | ------- |
@@ -338,4 +339,8 @@
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
