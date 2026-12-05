@@ -131,6 +131,7 @@
 | [1260-shift-2d-grid](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Hash Table
 |  |
@@ -185,6 +186,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -192,6 +194,7 @@
 | [0856-score-of-parentheses](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/0856-score-of-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/nehamukhare16/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
